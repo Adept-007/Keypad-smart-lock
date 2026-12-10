@@ -1,0 +1,7 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+Keypad
+I2C_LCD
+LiquidCrystal_I2C
+Servo
